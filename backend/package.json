@@ -1,0 +1,30 @@
+{
+  "name": "resqlink-backend",
+  "version": "1.0.0",
+  "description": "Backend for ResQlink emergency response system",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "@graphql-tools/schema": "^10.0.25",
+    "apollo-server-express": "^3.12.1",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "firebase-admin": "^11.10.1",
+    "graphql": "^16.8.1",
+    "graphql-subscriptions": "^3.0.0",
+    "graphql-ws": "^5.14.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.5.3",
+    "subscriptions-transport-ws": "^0.11.0",
+    "twilio": "^5.10.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
